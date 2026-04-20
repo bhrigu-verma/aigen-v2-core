@@ -1,0 +1,2 @@
+[console_scripts]
+aigen = aigen.cli.main:app
